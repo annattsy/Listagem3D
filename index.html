@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle de Impressora</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+  <h1>📠 Controle de Impressões</h1>
+  
+  <div class="form">
+    <label for="nome">Selecione seu nome:</label>
+      <select id="nome">
+        <option value="">-Selecione aqui-</option>
+        <option value="Allana">Allana</option>
+        <option value="Amanda">Amanda</option>
+        <option value="Ana Julia">Ana Julia</option>
+        <option value="Ana Correa">Ana Correa</option>
+        <option value="Anna Neves">Anna Neves</option>
+        <option value="Any">Any</option>
+        <option value="Beatriz">Beatriz</option>
+        <option value="Bruna">Bruna</option>
+        <option value="Elisa">Elisa</option>
+        <option value="Erik">Erik</option>
+        <option value="Heitor">Heitor</option>
+        <option value="João Gabriel">João Gabriel</option>
+        <option value="João Hugo">João Hugo</option>
+        <option value="Letícia">Letícia</option>
+        <option value="Lorena">Lorena</option>
+        <option value="Maisa">Maisa</option>
+        <option value="Marina">Marina</option>
+        <option value="Matheus">Matheus</option>
+        <option value="Miguel">Miguel</option>
+        <option value="Murilo">Murilo</option>
+        <option value="Otávio">Otávio</option>
+        <option value="Rafaela">Rafaela</option>
+        <option value="Rayssa">Rayssa</option>
+        <option value="Richard">Richard</option>
+        <option value="Samuel">Samuel</option>
+        <option value="Stéfani">Stéfani</option>
+        <option value="Tayná">Tayná</option>
+        <option value="Thaila">Thaila</option>
+        <option value="Thailany">Thailany</option>
+        <option value="Vitor">Vitor</option>
+      </select>
+    <label for="duracao">Duração:</label>
+      <div class="time-inputs">
+        <input type="range" id="duracao" min="1" max="59" value="1" oninput="atualizarValor()">
+        <span id="valorDuracao">1 min</span>
+        <select id="tipoTempo" onchange="atualizarRange()">
+          <option value="min">Minutos</option>
+          <option value="h">Horas</option>
+        </select>
+    </div>
+        <p class="disclaimer">(aproximadamente)</p>
+
+        <button onclick="adicionar()">Adicionar à fila</button>
+  </div>
+
+  <div class="listas">
+    <div class="lista">
+      <h2>Esperando ⏳</h2>
+      <ul id="fila"></ul>
+    </div>
+    <div class="lista">
+      <h2>Em andamento 🔄</h2>
+      <ul id="andamento"></ul>
+    </div>
+  </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

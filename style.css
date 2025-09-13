@@ -1,0 +1,148 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f8fc;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form {
+  background: #f0f4ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+select, input, button {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+button {
+  margin-top: 15px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #357ab7;
+}
+
+.listas {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.lista {
+  flex: 1;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.lista h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-buttons button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  font-size: 0.85em;
+  border-radius: 6px;
+}
+
+.start {
+  background: #007bff;
+}
+
+.finish {
+  background: #e74c3c;
+}
+
+.disclaimer {
+  font-size: 0.8em;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* Estilo da barrinha */
+.time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#duracao {
+  flex: 1;
+}
+
+#valorDuracao {
+  min-width: 60px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Efeitos para os botões de controle (Pausar/Cancelar) */
+.item-buttons button.pause:hover,
+.item-buttons button.pause:active,
+.item-buttons button.cancel:hover,
+.item-buttons button.cancel:active {
+    background-color: #d9534f; /* Cor vermelha */
+    border-color: #d43f3a;
+    color: white;
+}
+
+/* Efeito para o botão de adicionar na fila */
+.add-button:hover,
+.add-button:active {
+    background-color: #5cb85c; /* Cor verde */
+    border-color: #4cae4c;
+    color: white;
+}
